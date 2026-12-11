@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-27)
+## Unreleased (2026-12-11)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`79ea4da`](https://github.com/stdlib-js/stdlib/commit/79ea4da7f6cddc0a17ef879eda8bc88ffc5ac029) - **refactor:** use `constants/float64/nan` in `stats/base/dists/bernoulli/kurtosis` [(#17315)](https://github.com/stdlib-js/stdlib/pull/17315) _(by Razeen Shaheed)_
 -   [`9b89fe3`](https://github.com/stdlib-js/stdlib/commit/9b89fe37ca379de03e9156f28b57f3cb19c14190) - **test:** migrate `stats/base/dists/bernoulli/kurtosis` to ULP-based assertions [(#15372)](https://github.com/stdlib-js/stdlib/pull/15372) _(by Athan Reines)_
 -   [`f38e8a7`](https://github.com/stdlib-js/stdlib/commit/f38e8a7b433e0e9888eb57c83f4374073089ad85) - **docs:** clean-up parameters in Julia fixtures scripts _(by Philipp Burckhardt)_
 
@@ -25,10 +26,11 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Philipp Burckhardt
+-   Razeen Shaheed
 
 </section>
 
